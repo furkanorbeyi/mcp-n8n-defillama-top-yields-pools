@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "apify-defillama-top-yields-pools": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server",
+        "--actors",
+        "furkan_orbeyi/defillama-top-yields-pools"
+      ],
+      "env": {
+        "APIFY_TOKEN": "<YOUR_APIFY_API_TOKEN>"
+      }
+    }
+  }
+}
